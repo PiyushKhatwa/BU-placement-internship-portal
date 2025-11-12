@@ -1,0 +1,36 @@
+{
+  "name": "bu-placement-portal",
+  "version": "1.0.0",
+  "description": "BU Placement & Internship Portal - MERN Microservices Application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "docker-compose up",
+    "build": "docker-compose up --build",
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "logs": "docker-compose logs -f",
+    "clean": "docker-compose down -v"
+  },
+  "keywords": [
+    "placement",
+    "internship",
+    "mern",
+    "microservices",
+    "docker",
+    "bennett-university"
+  ],
+  "author": "BU Placement Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/bu-placement-portal.git"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^7.0.0"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/bu-placement-portal/issues"
+  },
+  "homepage": "https://github.com/yourusername/bu-placement-portal#readme"
+}

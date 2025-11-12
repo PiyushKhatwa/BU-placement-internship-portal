@@ -1,0 +1,30 @@
+version: '3'
+services:
+  gateway:
+    networks:
+      - bu-network
+  auth:
+    networks:
+      - bu-network
+  user:
+    networks:
+      - bu-network
+  internship:
+    networks:
+      - bu-network
+  application:
+    networks:
+      - bu-network
+  admin:
+    networks:
+      - bu-network
+  notification:
+    networks:
+      - bu-network
+  frontend:
+    networks:
+      - bu-network
+
+networks:
+  bu-network:
+    driver: bridge
